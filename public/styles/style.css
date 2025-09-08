@@ -1,0 +1,183 @@
+*,
+*::after,
+*::before {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+nav {
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1em 2em;
+    background-color: whitesmoke;
+    color: green;
+    z-index: 1;
+    margin-bottom: 1em;
+
+}
+
+nav .title {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+nav .bars {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  position: absolute;
+  right: 20px;
+  /* display: none; */
+}
+nav .bars .bar {
+  width: 30px;
+  height: 5px;
+  background-color: green;
+  border-radius: 20px;
+  display: none;
+}
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 5em;
+    position: relative;
+}
+nav ul::after {
+    content: "";
+    position: absolute;
+    background-color: red;
+    width: 50px;
+    height: 50px;
+    display: none;
+}
+nav ul li {
+    list-style: None;
+}
+a{
+    text-decoration: none;
+    color: green;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+form {
+    width: 300px;
+    padding: 2em;
+    border: 2px solid green;
+    border-radius: 20px;
+    margin-top: 3em;
+}
+form input[type="text"] {
+    width: 100%;
+    padding: .5em 0;
+    outline: none;
+    border: none;
+    border-bottom: 2px solid green;
+    margin-bottom: 5em;
+}
+form input[type="submit"] {
+    width: 100%;
+    background-color: green;
+    border: none;
+    padding-block: .5em;
+    font-size: 17px;
+    border-radius: 10px;
+    color: white; 
+}
+ 
+form textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: .5em;
+    outline: none;
+    border-radius: 5px;
+    margin-block: 1em;
+    height: 300px;
+}
+.submit {
+    padding: 2em;
+    border: 2px solid green;
+    width: 300px;
+    border-radius: 30px;
+    text-align: center;
+}
+.submit p {
+    margin-block: 1em;
+}
+.submit button {
+    width: 100%;
+    padding-block: 1em;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(50, 206, 50);
+    font-size: 17px;
+}
+.submit button a {
+    color: white;
+}
+
+.about-us {
+    padding: 2em;
+    border-radius: 30px;
+    /* margin-top: 5em; */
+    position: relative;
+    z-index: -1
+}
+.about-us h1 {
+    text-align: center;
+    margin-block: .5em 1em;
+    color: green;
+}
+.about-us p, li {
+    margin-block: 1em;
+}
+.about-us p {
+    line-height: 2;
+}
+.about-us li {
+    font-size: 15px;
+    line-height: 2;
+}
+.about-us .heading {
+    display: flex;
+    align-items: center;
+    gap: .5em;
+}
+@media screen and (max-width: 770px) {
+    nav .bars .bar {
+        display: block;
+    }
+    nav ul {
+        position: absolute;
+        flex-direction: column;
+        left: 0;
+        top: 3.5em;
+        gap: .5em;
+        width: 100%;
+        background-color: aliceblue;
+        padding: 1em;
+    }
+    nav ul li {
+        width: 100%;
+        text-align: center;
+        padding-block: .5em;
+    }
+    nav ul li:hover {
+        background-color: aquamarine;
+    }
+    .hidden {
+        display: none;
+    }
+
+}
+
+
+

@@ -1,0 +1,5 @@
+<%- include("header.ejs") %>
+<% for (let i = 0 ; i < title.length ; i++) { %>
+    <h1 style="margin: 1em; color: green;"><%= title[i] %> </h1>
+    <p style="margin: 2em"><%= content[i] %></p><hr>
+<% } %>
